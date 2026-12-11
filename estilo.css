@@ -173,7 +173,8 @@ h2{font-weight:700;font-size:clamp(2.1rem, 1.4rem + 2.6vw, 3.5rem);line-height:1
 }
 @supports ((animation-timeline: view()) and (animation-range: 0% 100%)){
   @media (prefers-reduced-motion:no-preference){
-    .slide .aparelho,.slide-texto{animation:foco linear both;animation-timeline:view(inline)}
+    .slide{view-timeline:--tela inline}
+    .slide > .aparelho,.slide > .slide-texto{animation:foco linear both;animation-timeline:--tela}
     @keyframes foco{0%{opacity:.25;scale:.92}35%,65%{opacity:1;scale:1}100%{opacity:.25;scale:.92}}
   }
 }
