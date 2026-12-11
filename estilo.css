@@ -140,6 +140,8 @@ h2{font-weight:700;font-size:clamp(2.1rem, 1.4rem + 2.6vw, 3.5rem);line-height:1
 
 .paineis{display:grid;margin-top:1.5rem}
 .painel{grid-area:1/1;min-width:0}
+.painel:not([hidden]){position:relative;z-index:1}
+.painel[hidden]{pointer-events:none}
 .painel[data-app="tv"]{--acento:var(--verde);--brilho:rgb(74 222 154 / .14)}
 .painel[data-app="dc"]{--acento:var(--azul);--brilho:rgb(141 180 255 / .16)}
 .painel-miolo{position:relative;padding:clamp(1.25rem, .8rem + 2vw, 2.5rem);border-radius:2rem;border:1px solid var(--linha);
