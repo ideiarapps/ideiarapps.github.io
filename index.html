@@ -4,207 +4,280 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ideiar Apps — apps simples para o dia a dia</title>
-<meta name="description" content="Tudo Verde e Dia Certo: apps Android sem propaganda, sem cadastro e sem coleta de dados. Tudo fica só no seu celular.">
-<meta name="theme-color" content="#0B1838">
+<meta name="description" content="Tudo Verde e Dia Certo: apps Android sem internet, sem propaganda, sem cadastro e sem coleta de dados. Tudo fica só no seu celular.">
+<meta name="theme-color" content="#05070C">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://ideiarapps.com.br/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Ideiar Apps">
 <meta property="og:title" content="Ideiar Apps — apps simples para o dia a dia">
-<meta property="og:description" content="Tudo Verde e Dia Certo: apps Android sem propaganda, sem cadastro e sem coleta de dados. Tudo fica só no seu celular.">
+<meta property="og:description" content="Tudo Verde e Dia Certo: apps Android sem internet, sem propaganda, sem cadastro e sem coleta de dados. Tudo fica só no seu celular.">
 <meta property="og:url" content="https://ideiarapps.com.br/">
 <meta property="og:image" content="https://ideiarapps.com.br/imagens/compartilhar.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ideiar Apps: apps simples para cuidar do seu dia a dia, com as telas do Tudo Verde e do Dia Certo.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plus-jakarta-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
+<script type="module" src="app.js"></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <div class="faixa">
+  <div class="faixa topo-linha">
     <a class="marca" href="#" aria-label="Ideiar Apps, início">
-      <svg class="selo" viewBox="0 0 40 40" aria-hidden="true">
-        <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M20 9.5 23.2 20 20 30.5 16.8 20Z" fill="currentColor"/>
-      </svg>
+      <svg class="selo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 9.5 23.2 20 20 30.5 16.8 20Z" fill="currentColor"/></svg>
       <span>Ideiar Apps</span>
     </a>
     <nav aria-label="Principal">
       <ul>
         <li><a href="#apps">Apps</a></li>
-        <li><a href="#telas">Telas</a></li>
-        <li><a href="#testar">Ser testador</a></li>
+        <li><a href="#tecnologia">Tecnologia</a></li>
         <li><a href="#duvidas">Dúvidas</a></li>
-        <li><a href="#contato">Contato</a></li>
+        <li><a class="nav-botao" href="#testar">Ser testador</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main id="conteudo">
+
+  <!-- ============ ABERTURA ============ -->
   <section class="abertura" aria-labelledby="titulo">
+    <div class="ceu" aria-hidden="true"></div>
     <div class="faixa abertura-grade">
       <div class="abertura-texto">
-        <p class="sobretitulo">Apps Android · feitos no Brasil</p>
-        <h1 id="titulo">Apps simples para cuidar do seu dia a dia.</h1>
-        <p class="chamada">Contas, remédios e lembretes no dia certo. Sem propaganda, sem cadastro e sem coleta de dados: tudo fica só no seu celular.</p>
+        <p class="sobretitulo"><span class="ponto" aria-hidden="true"></span>Apps Android · feitos no Brasil</p>
+        <h1 id="titulo">Apps simples para o seu dia a dia. <em>E que não saem do seu celular.</em></h1>
+        <p class="chamada">Contas, remédios e lembretes no dia certo. Sem internet, sem propaganda, sem cadastro e sem coleta de dados.</p>
         <p class="acoes">
-          <a class="botao botao-cheio" href="#apps">Conhecer os apps</a>
-          <a class="botao botao-contorno" href="#testar">Quero ser testador</a>
+          <a class="botao botao-ouro" href="#apps">Ver os apps por dentro</a>
+          <a class="botao botao-vidro" href="#testar">Quero ser testador</a>
         </p>
-        <ul class="numeros" aria-label="Nossos números">
-          <li><b>0</b> anúncios</li>
-          <li><b>0</b> dados coletados</li>
-          <li><b>2</b> apps Android</li>
-        </ul>
+        <dl class="placar">
+          <div><dt>Permissão de internet</dt><dd>0</dd></div>
+          <div><dt>Anúncios</dt><dd>0</dd></div>
+          <div><dt>Contas para criar</dt><dd>0</dd></div>
+          <div><dt>Android</dt><dd>8+</dd></div>
+        </dl>
       </div>
+
       <div class="vitrine" aria-hidden="true">
-        <figure class="celular celular-atras"><img src="imagens/tudo-verde-tela.webp" width="540" height="960" alt=""></figure>
-        <figure class="celular celular-frente"><img src="imagens/dia-certo-tela.webp" width="540" height="960" alt=""></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="apps" class="secao secao-clara" aria-labelledby="titulo-apps">
-    <div class="faixa">
-      <h2 id="titulo-apps">Nossos apps</h2>
-      <p class="intro">Cada app faz uma coisa bem feita, com letra grande, botões fáceis e frases curtas.</p>
-      <div class="cartoes">
-        <article class="cartao">
-          <img src="imagens/tudo-verde-icone.webp" width="192" height="192" alt="">
-          <header>
-            <h3>Tudo Verde</h3>
-            <p class="subtitulo">Contas a Pagar</p>
-            <p class="situacao situacao-ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Em teste fechado na Google Play</p>
-          </header>
-          <div>
-            <p>Mostra quanto falta pagar no mês, avisa antes do vencimento e guarda seus comprovantes.</p>
-            <ul>
-              <li>Aviso 3 dias antes e no dia</li>
-              <li>Comprovante direto do app do banco</li>
-              <li>Quanto você pagou no ano</li>
-            </ul>
-          </div>
-          <footer>
-            <a class="botao botao-escuro" href="mailto:ideiarapps@gmail.com?subject=Quero%20testar%20o%20Tudo%20Verde">Quero testar<span class="so-leitor"> o Tudo Verde</span></a>
-            <a class="link" href="https://museprojects.github.io/tudo-verde-privacidade/">Política de privacidade<span class="so-leitor"> do Tudo Verde</span></a>
-          </footer>
-        </article>
-
-        <article class="cartao">
-          <img src="imagens/dia-certo-icone.webp" width="192" height="192" alt="">
-          <header>
-            <h3>Dia Certo</h3>
-            <p class="subtitulo">Lembretes e Remédio</p>
-            <p class="situacao situacao-espera"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.8V8l2.2 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Em preparação para a Google Play</p>
-          </header>
-          <div>
-            <p>Remédio, pílula, ciclo, contas, vacinas, CNH e garantias, com aviso no dia e na hora certa.</p>
-            <ul>
-              <li>“Tomei” ou “Adiar 10 min” no próprio aviso</li>
-              <li>Pílula com cartela e aviso discreto</li>
-              <li>Calendário com uma cor para cada tipo</li>
-            </ul>
-          </div>
-          <footer>
-            <a class="botao botao-escuro" href="mailto:ideiarapps@gmail.com?subject=Quero%20ser%20avisado%20sobre%20o%20Dia%20Certo">Quero ser avisado<span class="so-leitor"> quando o Dia Certo sair</span></a>
-            <a class="link" href="https://museprojects.github.io/dia-certo-privacidade/">Política de privacidade<span class="so-leitor"> do Dia Certo</span></a>
-          </footer>
-        </article>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="telas" class="secao secao-areia" aria-labelledby="titulo-telas">
-    <div class="faixa">
-      <h2 id="titulo-telas">Veja por dentro</h2>
-      <p class="intro">Telas reais dos apps, com dados de exemplo. Deslize para o lado para ver mais.</p>
-
-      <div class="galeria-bloco">
-        <h3><img src="imagens/tudo-verde-icone.webp" width="48" height="48" alt="">Tudo Verde</h3>
-        <div class="galeria" role="region" aria-label="Telas do Tudo Verde" tabindex="0">
-          <figure><img src="imagens/telas/tv-contas.webp" width="450" height="800" loading="lazy" alt="Tela inicial do Tudo Verde com o valor que falta pagar no mês e as contas que vencem primeiro"><figcaption>Quanto falta pagar neste mês</figcaption></figure>
-          <figure><img src="imagens/telas/tv-pagar.webp" width="450" height="800" loading="lazy" alt="Pergunta “Pagou tudo?” com os botões para confirmar o valor ou informar outro valor"><figcaption>“Paguei” em um toque</figcaption></figure>
-          <figure><img src="imagens/telas/tv-comprovantes.webp" width="450" height="800" loading="lazy" alt="Lista de comprovantes guardados do mês, com os botões Enviar e Apagar"><figcaption>Comprovantes guardados</figcaption></figure>
-          <figure><img src="imagens/telas/tv-ano.webp" width="450" height="800" loading="lazy" alt="Gráfico com quanto foi pago em cada mês do ano"><figcaption>Quanto você pagou no ano</figcaption></figure>
-        </div>
-      </div>
-
-      <div class="galeria-bloco">
-        <h3><img src="imagens/dia-certo-icone.webp" width="48" height="48" alt="">Dia Certo <span class="etiqueta">em preparação</span></h3>
-        <div class="galeria" role="region" aria-label="Telas do Dia Certo" tabindex="0">
-          <figure><img src="imagens/telas/dc-hoje.webp" width="450" height="800" loading="lazy" alt="Tela Hoje do Dia Certo, com a semana no topo e os lembretes do dia, cada um com seu botão"><figcaption>Tudo de hoje numa tela</figcaption></figure>
-          <figure><img src="imagens/telas/dc-calendario.webp" width="450" height="800" loading="lazy" alt="Calendário do mês com pontinhos coloridos nos dias que têm lembrete"><figcaption>Calendário com uma cor para cada tipo</figcaption></figure>
-          <figure><img src="imagens/telas/dc-tipos.webp" width="450" height="800" loading="lazy" alt="Lista dos tipos de lembrete: remédio, pílula, ciclo, conta, vacina, documento, garantia, prova e outro"><figcaption>O que lembrar: você escolhe</figcaption></figure>
-          <figure><img src="imagens/telas/dc-temas.webp" width="450" height="800" loading="lazy" alt="Escolha de tema visual do app, com seis opções de cores"><figcaption>Seis temas, para todo gosto</figcaption></figure>
+        <div class="palco">
+          <figure class="aparelho aparelho-atras"><img src="imagens/tudo-verde-tela.webp" width="540" height="960" alt=""></figure>
+          <figure class="aparelho aparelho-frente"><img src="imagens/dia-certo-tela.webp" width="540" height="960" alt="" fetchpriority="high"></figure>
+          <p class="selo-flutuante selo-1"><span class="ok">✓</span> Funciona sem internet</p>
+          <p class="selo-flutuante selo-2"><span class="ok">✓</span> Dados só no aparelho</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="privacidade" class="secao secao-escura" aria-labelledby="titulo-compromissos">
+  <!-- ============ APPS (abas + carrossel) ============ -->
+  <section id="apps" class="secao" aria-labelledby="titulo-apps">
     <div class="faixa">
-      <h2 id="titulo-compromissos">Nossos compromissos</h2>
-      <ul class="compromissos">
-        <li>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="8" width="22" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 26 26 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <h3>Sem propaganda</h3>
-          <p>Nenhum anúncio aparece nos apps.</p>
-        </li>
-        <li>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 26c1.6-4.4 5-6.5 9-6.5s7.4 2.1 9 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <h3>Sem cadastro</h3>
-          <p>Abre e usa. Não precisa criar conta nem dar seu e-mail.</p>
-        </li>
-        <li>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="10" y="4" width="12" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 24h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <h3>Tudo no seu celular</h3>
-          <p>Os apps não usam a internet. Nada é enviado para nós.</p>
-        </li>
-        <li>
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 26 8v7c0 6.2-4.2 11-10 13-5.8-2-10-6.8-10-13V8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m11.5 16 3.2 3.2 6-6.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <h3>Cópia quando você quiser</h3>
-          <p>A cópia de segurança é um arquivo que você guarda onde escolher.</p>
-        </li>
-      </ul>
+      <p class="rotulo revelar">Os apps</p>
+      <h2 id="titulo-apps" class="revelar">Veja cada tela, <em>com calma.</em></h2>
+      <p class="intro revelar">Escolha o app e passe as telas para o lado. Cada uma vem com uma explicação curta do que faz. Os dados nas telas são exemplos.</p>
+
+      <div class="abas revelar" role="tablist" aria-label="Escolha o app">
+        <button type="button" role="tab" id="aba-tv" aria-selected="true" class="aba aba-tv">
+          <img src="imagens/tudo-verde-icone.webp" width="40" height="40" alt="">
+          <span><b>Tudo Verde</b><small>Contas a pagar</small></span>
+        </button>
+        <button type="button" role="tab" id="aba-dc" aria-selected="false" tabindex="-1" class="aba aba-dc">
+          <img src="imagens/dia-certo-icone.webp" width="40" height="40" alt="">
+          <span><b>Dia Certo</b><small>Lembretes e remédio</small></span>
+        </button>
+      </div>
+
+      <div class="paineis">
+        <!-- ---------- TUDO VERDE ---------- -->
+        <div role="tabpanel" id="painel-tv" aria-labelledby="aba-tv" class="painel" data-app="tv">
+          <div class="painel-miolo">
+            <div class="painel-topo">
+              <p class="situacao situacao-ok"><span class="luz" aria-hidden="true"></span>Em teste fechado na Google Play</p>
+              <p class="painel-links">
+                <a class="botao botao-app" href="mailto:ideiarapps@gmail.com?subject=Quero%20testar%20o%20Tudo%20Verde">Quero testar<span class="so-leitor"> o Tudo Verde</span></a>
+                <a class="link" href="https://museprojects.github.io/tudo-verde-privacidade/">Política de privacidade<span class="so-leitor"> do Tudo Verde</span></a>
+              </p>
+            </div>
+
+            <section class="carrossel" aria-roledescription="carrossel" aria-label="Telas do Tudo Verde">
+              <div class="trilho" tabindex="0" role="group" aria-label="Telas">
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="1 de 6" data-mini="imagens/telas/mini/tv-1-contas.webp" data-nome="Quanto falta pagar">
+                  <div class="slide-texto"><span class="passo">01 <i>/ 06</i></span><h3>Quanto falta pagar, logo de cara</h3><p>Ao abrir, você vê o total do mês, quanto já pagou e quanto ainda falta. As contas vencidas aparecem primeiro, em destaque.</p><ul><li>Barra que mostra o mês andando</li><li>Vencidas e próximas separadas</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/tv-1-contas.webp" width="540" height="960" loading="lazy" alt="Tela inicial do Tudo Verde: falta pagar R$ 1.893,79 em dezembro, com a conta vencida no topo e as próximas abaixo"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="2 de 6" data-mini="imagens/telas/mini/tv-2-pagar.webp" data-nome="Paguei em um toque">
+                  <div class="slide-texto"><span class="passo">02 <i>/ 06</i></span><h3>“Paguei” em um toque</h3><p>Toque em Paguei e confirme o valor. Pagou só uma parte? Informe quanto pagou e o app mostra quanto ainda falta.</p><ul><li>Sem formulário longo</li><li>Mudou de ideia? Dá para desfazer</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/tv-2-pagar.webp" width="540" height="960" loading="lazy" alt="Pergunta “Pagou tudo?” com os botões Sim, paguei R$ 1.236,40 e Paguei outro valor"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="3 de 6" data-mini="imagens/telas/mini/tv-3-comprovantes.webp" data-nome="Comprovantes">
+                  <div class="slide-texto"><span class="passo">03 <i>/ 06</i></span><h3>Comprovantes no lugar certo</h3><p>Guarde o PDF ou a foto do comprovante junto da conta, direto do app do banco. Depois é só enviar ou apagar quando quiser.</p><ul><li>Organizados por mês</li><li>PDF e foto</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/tv-3-comprovantes.webp" width="540" height="960" loading="lazy" alt="Lista de comprovantes de dezembro, com os botões Enviar e Apagar em cada um"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="4 de 6" data-mini="imagens/telas/mini/tv-4-ano.webp" data-nome="Seu ano">
+                  <div class="slide-texto"><span class="passo">04 <i>/ 06</i></span><h3>Seu ano em um gráfico</h3><p>Veja quanto pagou em cada mês, o total do ano, a média por mês e qual mês pesou mais no bolso.</p><ul><li>Total e média automáticos</li><li>Mês a mês, conta por conta</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/tv-4-ano.webp" width="540" height="960" loading="lazy" alt="Gráfico de barras com o valor pago em cada mês de 2026 e o total do ano"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="5 de 6" data-mini="imagens/telas/mini/tv-5-adicionar.webp" data-nome="Comece em segundos">
+                  <div class="slide-texto"><span class="passo">05 <i>/ 06</i></span><h3>Comece em segundos</h3><p>Marque as contas que você tem e salve. Valor e dia são opcionais: dá para colocar depois, com calma.</p><ul><li>Várias contas de uma vez</li><li>Nada de cadastro ou e-mail</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/tv-5-adicionar.webp" width="540" height="960" loading="lazy" alt="Tela Adicionar contas, com caixas para marcar Gás, Escola, TV e Streaming e o botão Salvar 2 contas"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="6 de 6" data-mini="imagens/telas/mini/tv-6-ajuda.webp" data-nome="Ajuda">
+                  <div class="slide-texto"><span class="passo">06 <i>/ 06</i></span><h3>Feito para todo mundo</h3><p>Letra maior com um toque, aviso de teste e um passo a passo para os lembretes chegarem na hora em qualquer celular.</p><ul><li>Aviso 3 dias antes e no dia</li><li>Cópia de segurança em arquivo seu</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/tv-6-ajuda.webp" width="540" height="960" loading="lazy" alt="Tela de Ajuda com o tamanho da letra, o lembrete das contas e o botão Mandar um aviso de teste"></figure>
+                </div>
+              </div>
+              <div class="controles">
+                <button type="button" class="seta" data-direcao="anterior" aria-label="Tela anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+                <nav class="miniaturas" aria-label="Escolha a tela"></nav>
+                <button type="button" class="seta" data-direcao="proxima" aria-label="Próxima tela"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+              </div>
+              <p class="so-leitor" role="status" aria-live="polite"></p>
+            </section>
+          </div>
+        </div>
+
+        <!-- ---------- DIA CERTO ---------- -->
+        <div role="tabpanel" id="painel-dc" aria-labelledby="aba-dc" class="painel" data-app="dc" hidden="until-found">
+          <div class="painel-miolo">
+            <div class="painel-topo">
+              <p class="situacao situacao-espera"><span class="luz" aria-hidden="true"></span>Em preparação para a Google Play</p>
+              <p class="painel-links">
+                <a class="botao botao-app" href="mailto:ideiarapps@gmail.com?subject=Quero%20ser%20avisado%20sobre%20o%20Dia%20Certo">Quero ser avisado<span class="so-leitor"> quando o Dia Certo sair</span></a>
+                <a class="link" href="https://museprojects.github.io/dia-certo-privacidade/">Política de privacidade<span class="so-leitor"> do Dia Certo</span></a>
+              </p>
+            </div>
+
+            <section class="carrossel" aria-roledescription="carrossel" aria-label="Telas do Dia Certo">
+              <div class="trilho" tabindex="0" role="group" aria-label="Telas">
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="1 de 7" data-mini="imagens/telas/mini/dc-1-hoje.webp" data-nome="Hoje">
+                  <div class="slide-texto"><span class="passo">01 <i>/ 07</i></span><h3>Tudo de hoje numa tela</h3><p>Remédios, contas e lembretes do dia, em ordem de horário. Marque “Tomei” ou “Paguei” ali mesmo, sem abrir nada.</p><ul><li>Semana sempre à vista no topo</li><li>“Tomei” e “Adiar 10 min” no próprio aviso</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-1-hoje.webp" width="540" height="960" loading="lazy" alt="Tela Hoje do Dia Certo com a semana no topo e os lembretes do dia: conta de internet, vacina do pet e dois remédios"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="2 de 7" data-mini="imagens/telas/mini/dc-2-calendario.webp" data-nome="Calendário">
+                  <div class="slide-texto"><span class="passo">02 <i>/ 07</i></span><h3>Calendário com uma cor para cada tipo</h3><p>Veja o mês inteiro de uma vez. Cada tipo tem sua cor, e dá para filtrar só remédios, só pílula ou só contas.</p><ul><li>Pontinhos coloridos em cada dia</li><li>Filtros com um toque</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-2-calendario.webp" width="540" height="960" loading="lazy" alt="Calendário de dezembro com pontos coloridos nos dias e filtros Todos, Remédio, Pílula e Conta"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="3 de 7" data-mini="imagens/telas/mini/dc-3-pilula.webp" data-nome="Pílula">
+                  <div class="slide-texto"><span class="passo">03 <i>/ 07</i></span><h3>Pílula com cartela de verdade</h3><p>Acompanhe a cartela dia a dia, com os dias de pausa. O aviso é discreto: não aparece escrito “pílula” na tela bloqueada.</p><ul><li>Próxima cartela calculada</li><li>Pular a pausa quando precisar</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-3-pilula.webp" width="540" height="960" loading="lazy" alt="Cartela da pílula com 21 círculos, os já tomados marcados, e a data da próxima cartela"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="4 de 7" data-mini="imagens/telas/mini/dc-4-ciclo.webp" data-nome="Ciclo">
+                  <div class="slide-texto"><span class="passo">04 <i>/ 07</i></span><h3>Ciclo menstrual com estimativa</h3><p>Anote quando a menstruação começou e veja a estimativa da próxima. É só uma estimativa: não serve para evitar gravidez.</p><ul><li>Histórico dos ciclos</li><li>Como a conta é feita, explicado</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-4-ciclo.webp" width="540" height="960" loading="lazy" alt="Tela do ciclo com o botão Menstruação começou hoje e a estimativa da próxima, entre 18 e 24 de dezembro"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="5 de 7" data-mini="imagens/telas/mini/dc-5-tipos.webp" data-nome="O que lembrar">
+                  <div class="slide-texto"><span class="passo">05 <i>/ 07</i></span><h3>Lembre do que quiser</h3><p>Remédio, pílula, ciclo, conta, vacina, documento, garantia, prova e o que mais precisar. Você escolhe o que aparece.</p><ul><li>CNH, RG e garantias com prazo</li><li>Fotos e PDF guardados junto</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-5-tipos.webp" width="540" height="960" loading="lazy" alt="Lista O que vai lembrar? com Remédio, Pílula, Ciclo, Conta, Vacina, Documento, Garantia, Prova e Outro"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="6 de 7" data-mini="imagens/telas/mini/dc-6-avisos.webp" data-nome="Avisos confiáveis">
+                  <div class="slide-texto"><span class="passo">06 <i>/ 07</i></span><h3>Avisos que chegam na hora</h3><p>O app confere se os avisos estão ligados, se a hora exata está liberada e se a bateria não vai segurar o lembrete. E deixa testar na hora.</p><ul><li>Volta a agendar sozinho se o celular reiniciar</li><li>Trava com digital ou PIN, se quiser</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-6-avisos.webp" width="540" height="960" loading="lazy" alt="Tela Lembretes confiáveis com Avisos ligados, Aviso na hora certa e Bateria liberada marcados, e o botão Testar aviso agora"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="7 de 7" data-mini="imagens/telas/mini/dc-7-temas.webp" data-nome="Temas">
+                  <div class="slide-texto"><span class="passo">07 <i>/ 07</i></span><h3>Seis temas, do claro ao escuro</h3><p>Safira, Clássico, Marfim, Aurora, Ônix e Champanhe. Se quiser, o app escurece sozinho à noite junto com o celular.</p><ul><li>Letra grande respeitada</li><li>Contraste pensado para ler fácil</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-7-temas.webp" width="540" height="960" loading="lazy" alt="Escolha de aparência com seis temas: Safira, Clássico, Marfim, Aurora, Ônix e Champanhe"></figure>
+                </div>
+              </div>
+              <div class="controles">
+                <button type="button" class="seta" data-direcao="anterior" aria-label="Tela anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+                <nav class="miniaturas" aria-label="Escolha a tela"></nav>
+                <button type="button" class="seta" data-direcao="proxima" aria-label="Próxima tela"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+              </div>
+              <p class="so-leitor" role="status" aria-live="polite"></p>
+            </section>
+            <p class="aviso-medico">O Dia Certo não é um dispositivo médico e não diagnostica, trata, cura nem previne doenças. Para orientação de saúde, consulte um profissional.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section id="testar" class="secao secao-clara" aria-labelledby="titulo-testar">
+  <!-- ============ TECNOLOGIA ============ -->
+  <section id="tecnologia" class="secao secao-funda" aria-labelledby="titulo-tec">
+    <div class="faixa">
+      <p class="rotulo revelar">Tecnologia</p>
+      <h2 id="titulo-tec" class="revelar">Privacidade que não depende de promessa.</h2>
+      <p class="intro revelar">A maioria dos apps promete cuidar dos seus dados. Os nossos simplesmente não têm como enviá-los: eles não pedem ao Android permissão de internet.</p>
+
+      <div class="grade-tec">
+        <article class="bloco bloco-grande revelar">
+          <h3>O que os apps podem acessar no seu celular</h3>
+          <p>Lista conferida no próprio pacote dos apps. Você também pode ver no celular, em Ajustes › Apps › Permissões.</p>
+          <ul class="permissoes">
+            <li class="nao"><span>Internet</span><b>Não</b></li>
+            <li class="nao"><span>Localização</span><b>Não</b></li>
+            <li class="nao"><span>Contatos</span><b>Não</b></li>
+            <li class="nao"><span>Câmera e microfone</span><b>Não</b></li>
+            <li class="sim"><span>Notificações <small>para avisar você</small></span><b>Sim</b></li>
+            <li class="sim"><span>Alarmes <small>para avisar na hora</small></span><b>Sim</b></li>
+          </ul>
+        </article>
+        <article class="bloco revelar">
+          <p class="numero">1,3 <small>MB</small></p>
+          <h3>Leves de verdade</h3>
+          <p>O Dia Certo tem 1,3 MB e o Tudo Verde, 5,4 MB. Menos espaço que muitas fotos do celular.</p>
+        </article>
+        <article class="bloco revelar">
+          <p class="numero">8<small>+</small></p>
+          <h3>Rodam em celular antigo</h3>
+          <p>Funcionam do Android 8 em diante, e foram testados com a letra do celular no tamanho máximo.</p>
+        </article>
+        <article class="bloco revelar">
+          <p class="icone" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="17" r="10"/><path d="M16 11v6l4 2.5M12 3h8"/></svg></p>
+          <h3>Avisos na hora exata</h3>
+          <p>Os lembretes usam os alarmes do próprio Android e voltam a ser agendados sozinhos quando o celular reinicia.</p>
+        </article>
+        <article class="bloco revelar">
+          <p class="icone" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 13V10a8 8 0 0 1 16 0v3"/><rect x="5" y="13" width="22" height="15" rx="3"/><path d="M16 19v4"/></svg></p>
+          <h3>Seus dados, seu arquivo</h3>
+          <p>A cópia de segurança é um arquivo que você guarda onde quiser. Trocou de celular? É só abrir esse arquivo no novo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTAR ============ -->
+  <section id="testar" class="secao" aria-labelledby="titulo-testar">
     <div class="faixa testar">
-      <div>
-        <h2 id="titulo-testar">Quer testar antes de todo mundo?</h2>
+      <div class="revelar">
+        <p class="rotulo">Ser testador</p>
+        <h2 id="titulo-testar">Use antes de todo mundo.</h2>
         <p class="intro">A Google pede que cada app novo seja testado por 12 pessoas durante 14 dias antes de chegar a todos. Hoje estamos chamando testadores para o <b>Tudo Verde</b>. Sua ajuda faz diferença.</p>
-        <p><a class="botao botao-escuro" href="mailto:ideiarapps@gmail.com?subject=Quero%20ser%20testador">Mandar e-mail</a></p>
+        <p><a class="botao botao-ouro" href="mailto:ideiarapps@gmail.com?subject=Quero%20ser%20testador">Quero ser testador</a></p>
       </div>
-      <ol class="passos">
+      <ol class="passos revelar">
         <li><h3>Mande seu e-mail</h3><p>Escreva para ideiarapps@gmail.com com o e-mail da sua conta Google.</p></li>
         <li><h3>Toque em “Participar”</h3><p>Você recebe o link do teste e entra pelo celular.</p></li>
         <li><h3>Use por 14 dias</h3><p>Instale pela Play Store e conte o que achou.</p></li>
       </ol>
     </div>
   </section>
-  <section id="duvidas" class="secao secao-areia" aria-labelledby="titulo-duvidas">
+
+  <!-- ============ DÚVIDAS ============ -->
+  <section id="duvidas" class="secao secao-funda" aria-labelledby="titulo-duvidas">
     <div class="faixa faq-grade">
-      <div>
-        <h2 id="titulo-duvidas">Dúvidas frequentes</h2>
-        <p class="intro">Respostas curtas e sinceras. Se faltar alguma, escreva para a gente.</p>
+      <div class="revelar">
+        <p class="rotulo">Dúvidas</p>
+        <h2 id="titulo-duvidas">Respostas curtas e sinceras.</h2>
+        <p class="intro">Se faltar alguma, escreva para ideiarapps@gmail.com.</p>
       </div>
-      <div class="faq">
-        <details><summary>Os apps são de graça?</summary><p>Sim, hoje são grátis e sem anúncios. No futuro pode existir um botão opcional para apoiar o projeto, sem tirar nada do que o app já faz.</p></details>
-        <details><summary>Preciso de internet para usar?</summary><p>Não. Os apps funcionam sem internet e nem pedem essa permissão ao celular.</p></details>
-        <details><summary>Onde ficam os meus dados?</summary><p>Só no seu celular. A gente não recebe nada. A cópia de segurança é um arquivo que você mesmo guarda onde quiser.</p></details>
-        <details><summary>Troquei de celular. Como levo meus dados?</summary><p>Faça a cópia de segurança no celular antigo e abra esse arquivo no app do celular novo.</p></details>
-        <details><summary>Os avisos não chegaram. E agora?</summary><p>Alguns celulares economizam bateria e atrasam avisos. Dentro de cada app, em Ajuda, tem o “aviso de teste” e o passo a passo para liberar a bateria.</p></details>
-        <details><summary>O Dia Certo substitui o médico?</summary><p>Não. Ele só lembra os horários que você mesmo cadastra. Não dá orientação médica e a estimativa do ciclo não serve para evitar gravidez.</p></details>
-        <details><summary>Os apps já estão na Play Store?</summary><p>O Tudo Verde está em teste fechado, com poucos testadores. O Dia Certo está em preparação. Quando chegarem a todos, o link aparece aqui.</p></details>
-        <details><summary>Quem faz os apps?</summary><p>A Ideiar Apps é um desenvolvedor independente do Brasil. Fale com a gente: ideiarapps@gmail.com.</p></details>
+      <div class="faq revelar">
+        <details name="faq"><summary>Os apps são de graça?</summary><p>Sim, hoje são grátis e sem anúncios. No futuro pode existir um botão opcional para apoiar o projeto, sem tirar nada do que o app já faz.</p></details>
+        <details name="faq"><summary>Preciso de internet para usar?</summary><p>Não. Os apps funcionam sem internet e nem pedem essa permissão ao celular.</p></details>
+        <details name="faq"><summary>Onde ficam os meus dados?</summary><p>Só no seu celular. A gente não recebe nada. A cópia de segurança é um arquivo que você mesmo guarda onde quiser.</p></details>
+        <details name="faq"><summary>Troquei de celular. Como levo meus dados?</summary><p>Faça a cópia de segurança no celular antigo e abra esse arquivo no app do celular novo.</p></details>
+        <details name="faq"><summary>Os avisos não chegaram. E agora?</summary><p>Alguns celulares economizam bateria e atrasam avisos. Dentro de cada app, em Ajuda, tem o “aviso de teste” e o passo a passo para liberar a bateria.</p></details>
+        <details name="faq"><summary>O Dia Certo substitui o médico?</summary><p>Não. Ele não é um dispositivo médico: só lembra os horários que você mesmo cadastra. Não dá orientação de saúde, e a estimativa do ciclo não serve para evitar gravidez.</p></details>
+        <details name="faq"><summary>Os apps já estão na Play Store?</summary><p>O Tudo Verde está em teste fechado, com poucos testadores. O Dia Certo está em preparação. Quando chegarem a todos, o link aparece aqui.</p></details>
+        <details name="faq"><summary>Quem faz os apps?</summary><p>A Ideiar Apps é um desenvolvedor independente do Brasil. Fale com a gente: ideiarapps@gmail.com.</p></details>
       </div>
     </div>
   </section>
@@ -213,7 +286,7 @@
 <footer id="contato" class="rodape">
   <div class="faixa rodape-grade">
     <div>
-      <p class="marca marca-rodape"><svg class="selo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 9.5 23.2 20 20 30.5 16.8 20Z" fill="currentColor"/></svg><span>Ideiar Apps</span></p>
+      <p class="marca"><svg class="selo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 9.5 23.2 20 20 30.5 16.8 20Z" fill="currentColor"/></svg><span>Ideiar Apps</span></p>
       <p>Apps Android feitos no Brasil.</p>
     </div>
     <div>
