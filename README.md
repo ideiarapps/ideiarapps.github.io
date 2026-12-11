@@ -1,6 +1,6 @@
 # Ideiar Apps
 
-Página da Ideiar Apps: https://ideiarapps.github.io
+Página da Ideiar Apps: https://ideiarapps.com.br
 
 Apps Android simples, sem propaganda, sem cadastro e sem coleta de dados.
 
