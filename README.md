@@ -5,7 +5,7 @@ Página da Ideiar Apps: https://ideiarapps.com.br
 Apps Android simples, sem propaganda, sem cadastro e sem coleta de dados.
 
 - **Tudo Verde: Contas a Pagar** — [política de privacidade](https://museprojects.github.io/tudo-verde-privacidade/)
-- **Dia Certo: Lembretes e Remédio** — [política de privacidade](https://museprojects.github.io/dia-certo-privacidade/)
+- **Dia Certo: Lembretes e Contas** — [política de privacidade](https://museprojects.github.io/dia-certo-privacidade/)
 
 Contato: ideiarapps@gmail.com
 

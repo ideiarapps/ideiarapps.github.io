@@ -152,7 +152,7 @@ h2{font-weight:700;font-size:clamp(2.1rem, 1.4rem + 2.6vw, 3.5rem);line-height:1
 .luz{width:.5rem;height:.5rem;border-radius:50%}
 .situacao-ok .luz{background:var(--verde);box-shadow:0 0 0 4px rgb(74 222 154 / .18)}
 .situacao-espera .luz{background:var(--ambar);box-shadow:0 0 0 4px rgb(242 196 107 / .18)}
-.aviso-medico{margin:1.25rem 0 0;font-size:.85rem;color:var(--texto-3)}
+.aviso-ciclo{margin:1.25rem 0 0;font-size:.85rem;color:var(--texto-3)}
 
 /* ---------- carrossel ---------- */
 .carrossel{margin-top:1.5rem;container:carrossel / inline-size}

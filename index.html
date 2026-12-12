@@ -21,8 +21,8 @@
 <meta property="og:image:alt" content="Ideiar Apps: apps simples para cuidar do seu dia a dia, com as telas do Tudo Verde e do Dia Certo.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/plus-jakarta-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=4">
-<script type="module" src="app.js?v=4"></script>
+<link rel="stylesheet" href="estilo.css?v=5">
+<script type="module" src="app.js?v=5"></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -53,7 +53,7 @@
       <div class="abertura-texto">
         <p class="sobretitulo"><span class="ponto" aria-hidden="true"></span>Apps Android · feitos no Brasil</p>
         <h1 id="titulo">Apps simples para o seu dia a dia. <em>E que não saem do seu celular.</em></h1>
-        <p class="chamada">Contas, remédios e lembretes no dia certo. Sem internet, sem propaganda, sem cadastro e sem coleta de dados.</p>
+        <p class="chamada">Lembretes, contas, documentos e ciclo no dia certo. Sem internet, sem propaganda, sem cadastro e sem coleta de dados.</p>
         <p class="acoes">
           <a class="botao botao-ouro" href="#apps">Ver os apps por dentro</a>
           <a class="botao botao-vidro" href="#testar">Quero ser testador</a>
@@ -91,7 +91,7 @@
         </button>
         <button type="button" role="tab" id="aba-dc" aria-selected="false" tabindex="-1" class="aba aba-dc">
           <img src="imagens/dia-certo-icone.webp" width="40" height="40" alt="">
-          <span><b>Dia Certo</b><small>Lembretes e remédio</small></span>
+          <span><b>Dia Certo</b><small>Lembretes e contas</small></span>
         </button>
       </div>
 
@@ -157,33 +157,37 @@
 
             <section class="carrossel" aria-roledescription="carrossel" aria-label="Telas do Dia Certo">
               <div class="trilho" tabindex="0" role="group" aria-label="Telas">
-                <div class="slide" role="group" aria-roledescription="tela" aria-label="1 de 7" data-mini="imagens/telas/mini/dc-1-hoje.webp" data-nome="Hoje">
-                  <div class="slide-texto"><span class="passo">01 <i>/ 07</i></span><h3>Tudo de hoje numa tela</h3><p>Remédios, contas e lembretes do dia, em ordem de horário. Marque “Tomei” ou “Paguei” ali mesmo, sem abrir nada.</p><ul><li>Semana sempre à vista no topo</li><li>“Tomei” e “Adiar 10 min” no próprio aviso</li></ul></div>
-                  <figure class="aparelho"><img src="imagens/telas/dc-1-hoje.webp" width="540" height="960" loading="lazy" alt="Tela Hoje do Dia Certo com a semana no topo e os lembretes do dia: conta de internet, vacina do pet e dois remédios"></figure>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="1 de 8" data-mini="imagens/telas/mini/dc-1-hoje.webp" data-nome="Hoje">
+                  <div class="slide-texto"><span class="passo">01 <i>/ 08</i></span><h3>Tudo de hoje numa tela</h3><p>Contas, tarefas de todo dia e outros lembretes, em ordem de horário. Marque “Feito” ou “Paguei” ali mesmo, sem abrir nada.</p><ul><li>Semana sempre à vista no topo</li><li>“Feito” e “Adiar 10 min” no próprio aviso</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-1-hoje.webp" width="540" height="960" loading="lazy" alt="Tela Hoje do Dia Certo com a semana no topo e os lembretes do dia: conta de luz que vence hoje, aniversário da Ana, regar as plantas e beber água marcados como feitos"></figure>
                 </div>
-                <div class="slide" role="group" aria-roledescription="tela" aria-label="2 de 7" data-mini="imagens/telas/mini/dc-2-calendario.webp" data-nome="Calendário">
-                  <div class="slide-texto"><span class="passo">02 <i>/ 07</i></span><h3>Calendário com uma cor para cada tipo</h3><p>Veja o mês inteiro de uma vez. Cada tipo tem sua cor, e dá para filtrar só remédios, só pílula ou só contas.</p><ul><li>Pontinhos coloridos em cada dia</li><li>Filtros com um toque</li></ul></div>
-                  <figure class="aparelho"><img src="imagens/telas/dc-2-calendario.webp" width="540" height="960" loading="lazy" alt="Calendário de dezembro com pontos coloridos nos dias e filtros Todos, Remédio, Pílula e Conta"></figure>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="2 de 8" data-mini="imagens/telas/mini/dc-2-calendario.webp" data-nome="Calendário">
+                  <div class="slide-texto"><span class="passo">02 <i>/ 08</i></span><h3>Calendário com uma cor para cada tipo</h3><p>Veja o mês inteiro de uma vez. Cada tipo tem sua cor, e dá para filtrar só o de todo dia, só contas ou só o ciclo.</p><ul><li>Pontinhos coloridos em cada dia</li><li>Filtros com um toque</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-2-calendario.webp" width="540" height="960" loading="lazy" alt="Calendário de dezembro com pontos coloridos nos dias, a estimativa do ciclo e os filtros Todos, Todo dia, Ciclo e Conta"></figure>
                 </div>
-                <div class="slide" role="group" aria-roledescription="tela" aria-label="3 de 7" data-mini="imagens/telas/mini/dc-3-pilula.webp" data-nome="Pílula">
-                  <div class="slide-texto"><span class="passo">03 <i>/ 07</i></span><h3>Pílula com cartela de verdade</h3><p>Acompanhe a cartela dia a dia, com os dias de pausa. O aviso é discreto: não aparece escrito “pílula” na tela bloqueada.</p><ul><li>Próxima cartela calculada</li><li>Pular a pausa quando precisar</li></ul></div>
-                  <figure class="aparelho"><img src="imagens/telas/dc-3-pilula.webp" width="540" height="960" loading="lazy" alt="Cartela da pílula com 21 círculos, os já tomados marcados, e a data da próxima cartela"></figure>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="3 de 8" data-mini="imagens/telas/mini/dc-3-todo-dia.webp" data-nome="Todo dia">
+                  <div class="slide-texto"><span class="passo">03 <i>/ 08</i></span><h3>Todo dia, no horário certo</h3><p>Beber água, regar as plantas, dar comida ao gato: escolha os horários e marque “Feito”. Veja os últimos 7 dias de uma vez.</p><ul><li>Pausar e continuar quando quiser</li><li>Para você ou para outra pessoa da família</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-3-todo-dia.webp" width="540" height="960" loading="lazy" alt="Lembrete Beber água, todo dia às 8:00, 12:00 e 16:00, com os próximos horários e os últimos 7 dias: 20 de 21 feitos"></figure>
                 </div>
-                <div class="slide" role="group" aria-roledescription="tela" aria-label="4 de 7" data-mini="imagens/telas/mini/dc-4-ciclo.webp" data-nome="Ciclo">
-                  <div class="slide-texto"><span class="passo">04 <i>/ 07</i></span><h3>Ciclo menstrual com estimativa</h3><p>Anote quando a menstruação começou e veja a estimativa da próxima. É só uma estimativa: não serve para evitar gravidez.</p><ul><li>Histórico dos ciclos</li><li>Como a conta é feita, explicado</li></ul></div>
-                  <figure class="aparelho"><img src="imagens/telas/dc-4-ciclo.webp" width="540" height="960" loading="lazy" alt="Tela do ciclo com o botão Menstruação começou hoje e a estimativa da próxima, entre 18 e 24 de dezembro"></figure>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="4 de 8" data-mini="imagens/telas/mini/dc-4-documento.webp" data-nome="Documentos">
+                  <div class="slide-texto"><span class="passo">04 <i>/ 08</i></span><h3>Documentos e garantias com prazo</h3><p>CNH, passaporte e garantias, com aviso antes de vencer. Guarde junto a foto ou o PDF.</p><ul><li>Aviso 30 dias antes, 7 dias antes e no dia</li><li>Fotos ficam só no app e não aparecem em prints</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-4-documento.webp" width="540" height="960" loading="lazy" alt="Documento CNH que vence em 22 de dezembro, faltam 11 dias, com espaço para guardar foto ou PDF e os avisos 30 dias antes, 7 dias antes e no dia"></figure>
                 </div>
-                <div class="slide" role="group" aria-roledescription="tela" aria-label="5 de 7" data-mini="imagens/telas/mini/dc-5-tipos.webp" data-nome="O que lembrar">
-                  <div class="slide-texto"><span class="passo">05 <i>/ 07</i></span><h3>Lembre do que quiser</h3><p>Remédio, pílula, ciclo, conta, vacina, documento, garantia, prova e o que mais precisar. Você escolhe o que aparece.</p><ul><li>CNH, RG e garantias com prazo</li><li>Fotos e PDF guardados junto</li></ul></div>
-                  <figure class="aparelho"><img src="imagens/telas/dc-5-tipos.webp" width="540" height="960" loading="lazy" alt="Lista O que vai lembrar? com Remédio, Pílula, Ciclo, Conta, Vacina, Documento, Garantia, Prova e Outro"></figure>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="5 de 8" data-mini="imagens/telas/mini/dc-5-ciclo.webp" data-nome="Ciclo">
+                  <div class="slide-texto"><span class="passo">05 <i>/ 08</i></span><h3>Ciclo menstrual com estimativa</h3><p>Anote quando a menstruação começou e veja a estimativa da próxima. É só uma estimativa: não serve para evitar gravidez.</p><ul><li>Histórico dos ciclos</li><li>Como a conta é feita, explicado</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-5-ciclo.webp" width="540" height="960" loading="lazy" alt="Tela do ciclo com o botão Menstruação começou hoje e a estimativa da próxima, entre 18 e 24 de dezembro"></figure>
                 </div>
-                <div class="slide" role="group" aria-roledescription="tela" aria-label="6 de 7" data-mini="imagens/telas/mini/dc-6-avisos.webp" data-nome="Avisos confiáveis">
-                  <div class="slide-texto"><span class="passo">06 <i>/ 07</i></span><h3>Avisos que chegam na hora</h3><p>O app confere se os avisos estão ligados, se a hora exata está liberada e se a bateria não vai segurar o lembrete. E deixa testar na hora.</p><ul><li>Volta a agendar sozinho se o celular reiniciar</li><li>Trava com digital ou PIN, se quiser</li></ul></div>
-                  <figure class="aparelho"><img src="imagens/telas/dc-6-avisos.webp" width="540" height="960" loading="lazy" alt="Tela Lembretes confiáveis com Avisos ligados, Aviso na hora certa e Bateria liberada marcados, e o botão Testar aviso agora"></figure>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="6 de 8" data-mini="imagens/telas/mini/dc-6-tipos.webp" data-nome="O que lembrar">
+                  <div class="slide-texto"><span class="passo">06 <i>/ 08</i></span><h3>Lembre do que quiser</h3><p>Todo dia, ciclo, conta, documento, garantia, prova e o que mais precisar. Você escolhe o que aparece.</p><ul><li>CNH, RG e garantias com prazo</li><li>Fotos e PDF guardados junto</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-6-tipos.webp" width="540" height="960" loading="lazy" alt="Lista O que vai lembrar? com Todo dia, Ciclo, Conta, Documento, Garantia, Prova e Outro"></figure>
                 </div>
-                <div class="slide" role="group" aria-roledescription="tela" aria-label="7 de 7" data-mini="imagens/telas/mini/dc-7-temas.webp" data-nome="Temas">
-                  <div class="slide-texto"><span class="passo">07 <i>/ 07</i></span><h3>Seis temas, do claro ao escuro</h3><p>Safira, Clássico, Marfim, Aurora, Ônix e Champanhe. Se quiser, o app escurece sozinho à noite junto com o celular.</p><ul><li>Letra grande respeitada</li><li>Contraste pensado para ler fácil</li></ul></div>
-                  <figure class="aparelho"><img src="imagens/telas/dc-7-temas.webp" width="540" height="960" loading="lazy" alt="Escolha de aparência com seis temas: Safira, Clássico, Marfim, Aurora, Ônix e Champanhe"></figure>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="7 de 8" data-mini="imagens/telas/mini/dc-7-avisos.webp" data-nome="Avisos confiáveis">
+                  <div class="slide-texto"><span class="passo">07 <i>/ 08</i></span><h3>Avisos que chegam na hora</h3><p>O app confere se os avisos estão ligados, se a hora exata está liberada e se a bateria não vai segurar o lembrete. E deixa testar na hora.</p><ul><li>Volta a agendar sozinho se o celular reiniciar</li><li>Trava com digital ou PIN, se quiser</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-7-avisos.webp" width="540" height="960" loading="lazy" alt="Tela Lembretes confiáveis com Avisos ligados, Aviso na hora certa e Bateria liberada marcados, e o botão Testar aviso agora"></figure>
+                </div>
+                <div class="slide" role="group" aria-roledescription="tela" aria-label="8 de 8" data-mini="imagens/telas/mini/dc-8-temas.webp" data-nome="Temas">
+                  <div class="slide-texto"><span class="passo">08 <i>/ 08</i></span><h3>Seis temas, do claro ao escuro</h3><p>Safira, Clássico, Marfim, Aurora, Ônix e Champanhe. Se quiser, o app escurece sozinho à noite junto com o celular.</p><ul><li>Letra grande respeitada</li><li>Contraste pensado para ler fácil</li></ul></div>
+                  <figure class="aparelho"><img src="imagens/telas/dc-8-temas.webp" width="540" height="960" loading="lazy" alt="Escolha de aparência com seis temas: Safira, Clássico, Marfim, Aurora, Ônix e Champanhe"></figure>
                 </div>
               </div>
               <div class="controles">
@@ -193,7 +197,7 @@
               </div>
               <p class="so-leitor" role="status" aria-live="polite"></p>
             </section>
-            <p class="aviso-medico">O Dia Certo não é um dispositivo médico e não diagnostica, trata, cura nem previne doenças. Para orientação de saúde, consulte um profissional.</p>
+            <p class="aviso-ciclo">A previsão do ciclo é só uma estimativa e não serve para evitar gravidez.</p>
           </div>
         </div>
       </div>
@@ -275,7 +279,7 @@
         <details name="faq"><summary>Onde ficam os meus dados?</summary><p>Só no seu celular. A gente não recebe nada. A cópia de segurança é um arquivo que você mesmo guarda onde quiser.</p></details>
         <details name="faq"><summary>Troquei de celular. Como levo meus dados?</summary><p>Faça a cópia de segurança no celular antigo e abra esse arquivo no app do celular novo.</p></details>
         <details name="faq"><summary>Os avisos não chegaram. E agora?</summary><p>Alguns celulares economizam bateria e atrasam avisos. Dentro de cada app, em Ajuda, tem o “aviso de teste” e o passo a passo para liberar a bateria.</p></details>
-        <details name="faq"><summary>O Dia Certo substitui o médico?</summary><p>Não. Ele não é um dispositivo médico: só lembra os horários que você mesmo cadastra. Não dá orientação de saúde, e a estimativa do ciclo não serve para evitar gravidez.</p></details>
+        <details name="faq"><summary>A estimativa do ciclo serve para evitar gravidez?</summary><p>Não. É só uma estimativa feita com as datas que você anota, e o ciclo muda de um mês para outro. O Dia Certo não mostra dias férteis.</p></details>
         <details name="faq"><summary>Os apps já estão na Play Store?</summary><p>O Tudo Verde está em teste fechado, com poucos testadores. O Dia Certo está em preparação. Quando chegarem a todos, o link aparece aqui.</p></details>
         <details name="faq"><summary>Quem faz os apps?</summary><p>A Ideiar Apps é um desenvolvedor independente do Brasil. Fale com a gente: ideiarapps@gmail.com.</p></details>
       </div>
