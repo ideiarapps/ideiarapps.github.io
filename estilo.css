@@ -260,3 +260,7 @@ h2{font-weight:700;font-size:clamp(2.1rem, 1.4rem + 2.6vw, 3.5rem);line-height:1
   .mini[aria-current="true"] img{outline-color:Highlight}
 }
 .topo .marca{min-height:var(--alvo)}
+.passos p a{color:var(--ouro);font-weight:600;text-underline-offset:3px;padding-block:.35rem}
+.passo-botoes{grid-column:2;display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem!important}
+.botao-linha{min-height:3rem;padding:0 1.3rem;background:transparent;color:var(--ouro);border:1.5px solid var(--ouro-2)}
+.botao-linha:hover{background:rgb(230 207 159 / .08)}
